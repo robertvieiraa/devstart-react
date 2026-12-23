@@ -1,11 +1,11 @@
 import { Eyebrow } from "../Eyebrow";
 import { Typography } from "../Typography";
 
-export const SessionHeader = () => {
+export const SessionHeader = ({ eyebrow, title }) => {
   return (
     <div className="flex flex-col gap-3 text-center">
-      <Eyebrow>Por que escolher nós</Eyebrow>
-      <Typography variant="h2">Rápido, fácil e prático</Typography>
+      <Eyebrow>{eyebrow}</Eyebrow>
+      <Typography variant="h2">{title}</Typography>
     </div>
   );
 };

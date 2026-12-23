@@ -28,7 +28,10 @@ export const WhyChooseUs = () => {
 
   return (
     <section className="my-25 m-auto max-w-[1300px]">
-      <SessionHeader />
+      <SessionHeader
+        eyebrow="Por que escolher nós"
+        title="Rápido, fácil e prático"
+      />
       <ul className="flex justify-evenly mt-8">
         {items.map((item, index) => (
           <BenefitCard item={item} key={index} />
